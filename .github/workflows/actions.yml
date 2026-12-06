@@ -26,6 +26,8 @@ jobs:
       - name: Process data
         run: python scripts/process.py
 
+      - uses: datasets/datapressr/.github/actions/data-gate@main
+
       - name: Commit changes
         run: |
           git config --local user.email "action@github.com"
