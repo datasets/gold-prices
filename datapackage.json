@@ -1,5 +1,5 @@
 {
-  "upkeep": {"mode": "living", "refresh": "daily", "workflow": ".github/workflows/actions.yml"},
+  "upkeep": {"mode": "living", "refresh": "monthly", "workflow": ".github/workflows/actions.yml"},
   "homepage": "https://www.worldbank.org/",
   "description": "Monthly and annual gold prices in USD per troy ounce from 1833 to present. Historical data (1833–1959) is sourced from records compiled by Timothy Green; data from 1960 onward is sourced from the World Bank Commodity Markets portal.",
   "licenses": [
