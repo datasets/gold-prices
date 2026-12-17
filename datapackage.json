@@ -123,8 +123,8 @@
   "views": [
     {
       "name": "gold-price-history",
-      "title": "Gold Price History Since 1833",
-      "description": "Monthly gold price in USD per troy ounce from 1833 to present. For over 130 years prices held near $20 under the gold standard. Nixon's 1971 decision to end dollar-gold convertibility broke the peg — prices have risen roughly 280× since, recently surpassing $5,000.",
+      "title": "Gold held near $20 an ounce for about a century and has risen about 90 times since 1971",
+      "description": "Gold price in US dollars per troy ounce, not adjusted for inflation, 1833 to November 2026: monthly from 1960; before that each month repeats the annual average. Gold stayed near $20 for about a century, then near $35 for decades from 1934. After Nixon ended dollar-gold convertibility in 1971 it rose from $43 in August 1971 to $3,821 in November 2026, about 90 times, having peaked above $5,000 in February 2026.",
       "resources": ["monthly-processed"],
       "specType": "plot",
       "spec": {
@@ -153,8 +153,8 @@
             "x": "x", "y": "y", "text": "label",
             "fill": "#6b7280",
             "fontSize": 11,
-            "textAnchor": "start",
-            "dx": 6
+            "textAnchor": "end",
+            "dx": -6
           },
           {
             "type": "line",
