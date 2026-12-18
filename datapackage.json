@@ -1,7 +1,11 @@
 {
-  "upkeep": {"mode": "living", "refresh": "monthly", "workflow": ".github/workflows/actions.yml"},
+  "upkeep": {
+    "mode": "living",
+    "refresh": "monthly",
+    "workflow": ".github/workflows/actions.yml"
+  },
   "homepage": "https://www.worldbank.org/",
-  "description": "Monthly and annual gold prices in USD per troy ounce from 1833 to present. Historical data (1833–1959) is sourced from records compiled by Timothy Green; data from 1960 onward is sourced from the World Bank Commodity Markets portal.",
+  "description": "Gold cost about $20 an ounce for a century and $38 when the dollar left gold in 1971; in November 2026 it was $3,800, after peaking above $5,000 in February. Monthly and annual gold prices in US dollars per troy ounce from 1833, from Timothy Green's historical table to 1959 and the World Bank from 1960.",
   "licenses": [
     {
       "name": "ODC-PDDL-1.0",
@@ -125,13 +129,19 @@
       "name": "gold-price-history",
       "title": "Gold held near $20 an ounce for about a century and has risen about 90 times since 1971",
       "description": "Gold price in US dollars per troy ounce, not adjusted for inflation, 1833 to November 2026: monthly from 1960; before that each month repeats the annual average. Gold stayed near $20 for about a century, then near $35 for decades from 1934. After Nixon ended dollar-gold convertibility in 1971 it rose from $43 in August 1971 to $3,821 in November 2026, about 90 times, having peaked above $5,000 in February 2026.",
-      "resources": ["monthly-processed"],
+      "resources": [
+        "monthly-processed"
+      ],
       "specType": "plot",
       "spec": {
-        "dateFields": ["Date"],
+        "dateFields": [
+          "Date"
+        ],
         "height": 420,
         "marginLeft": 70,
-        "x": { "label": null },
+        "x": {
+          "label": null
+        },
         "y": {
           "type": "log",
           "label": "Price (USD per troy oz, log scale)",
@@ -141,7 +151,11 @@
         "marks": [
           {
             "type": "ruleX",
-            "staticData": [{ "x": "1971-08-01" }],
+            "staticData": [
+              {
+                "x": "1971-08-01"
+              }
+            ],
             "x": "x",
             "stroke": "#9ca3af",
             "strokeDasharray": "4,4",
@@ -149,8 +163,16 @@
           },
           {
             "type": "text",
-            "staticData": [{ "x": "1971-08-01", "y": 4200, "label": "End of gold standard (1971)" }],
-            "x": "x", "y": "y", "text": "label",
+            "staticData": [
+              {
+                "x": "1971-08-01",
+                "y": 4200,
+                "label": "End of gold standard (1971)"
+              }
+            ],
+            "x": "x",
+            "y": "y",
+            "text": "label",
             "fill": "#6b7280",
             "fontSize": 11,
             "textAnchor": "end",
@@ -160,7 +182,7 @@
             "type": "line",
             "x": "Date",
             "y": "Price",
-            "stroke": "#b45309",
+            "stroke": "#111827",
             "strokeWidth": 1.5,
             "tip": true
           }
