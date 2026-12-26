@@ -74,22 +74,24 @@ def merge_with_existing(name_file, new_df):
     merged.Date = merged.Date.astype(str)
     merged.Price = pd.to_numeric(merged.Price, errors="coerce")
     merged.dropna(subset=["Price"], inplace=True)
-    merged.sort_values(by=["Date"], inplace=True)
+    # New rows come last, so they win. Drop duplicates before sorting: the sort is not stable.
     merged.drop_duplicates(subset=["Date"], keep="last", inplace=True)
+    merged.sort_values(by=["Date"], inplace=True)
     merged.Price = merged.Price.apply(lambda x: "{0:.3f}".format(x))
     merged.to_csv(output_path, index=False)
 
 
-def modify_and_create(name_file, symbol, sheetname, index_to_drop, drop_row):
+def modify_and_create(name_file, symbol, sheetname, drop_row):
     dfs = pd.read_excel(f"{cache}{name_file}.xls", sheet_name=sheetname)
     dfs = dfs.iloc[drop_row:]
     dfs.reset_index(drop=True, inplace=True)
-    dfs.drop(index=index_to_drop, inplace=True)
     header = dfs.iloc[0]
     dfs = dfs[1:]
     dfs.columns = header
     dfs.rename(columns={dfs.columns[0]: "Date"}, inplace=True)
     df = dfs.filter(["Date", "Gold"])
+    # Keep only the rows for a year or month; what sits between header and data varies by sheet.
+    df = df[df.Date.astype(str).str.match(r"^\d{4}(M\d{2})?$")]
     df.reset_index(drop=True, inplace=True)
     if symbol in str(df.Date[0]):
         df.Date = df.Date.str.replace(symbol, "-")
@@ -168,8 +170,8 @@ def process():
     print("Downloaded XLS files")
 
     print("Process XLS files (annual/monthly) and transform them into csvs")
-    modify_and_create("monthly", "M", "Monthly Prices", [1], 3)
-    modify_and_create("annual", "A", "Annual Prices (Nominal)", [1, 2], 5)
+    modify_and_create("monthly", "M", "Monthly Prices", 3)
+    modify_and_create("annual", "A", "Annual Prices (Nominal)", 5)
 
     print("Downloaded PDF file and process it into csv and merge with the main source")
     try:

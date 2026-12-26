@@ -5,7 +5,7 @@
     "workflow": ".github/workflows/actions.yml"
   },
   "homepage": "https://www.worldbank.org/",
-  "description": "Gold cost about $20 an ounce for a century and $38 when the dollar left gold in 1971; in November 2026 it was $3,800, after peaking above $5,000 in February. Monthly and annual gold prices in US dollars per troy ounce from 1833, from Timothy Green's historical table to 1959 and the World Bank from 1960.",
+  "description": "Gold cost about $20 an ounce for a century and $43 when the dollar left gold in August 1971; in November 2026 it was $3,800, after peaking above $5,000 in February. Monthly and annual gold prices in US dollars per troy ounce from 1833, from Timothy Green's historical table to 1959 and the World Bank from 1960.",
   "licenses": [
     {
       "name": "ODC-PDDL-1.0",
