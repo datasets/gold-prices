@@ -127,7 +127,7 @@
   "views": [
     {
       "name": "gold-price-history",
-      "title": "Gold held near $20 an ounce for about a century and has risen about 90 times since 1971",
+      "title": "Gold cost about $20 an ounce for a century, $43 in August 1971 and $3,800 in November 2026",
       "description": "Gold price in US dollars per troy ounce, not adjusted for inflation, 1833 to November 2026: monthly from 1960; before that each month repeats the annual average. Gold stayed near $20 for about a century, then near $35 for decades from 1934. After Nixon ended dollar-gold convertibility in 1971 it rose from $43 in August 1971 to $3,821 in November 2026, about 90 times, having peaked above $5,000 in February 2026.",
       "resources": [
         "monthly-processed"
@@ -190,5 +190,6 @@
       }
     }
   ],
-  "collection": "stock-market-data"
+  "collection": "stock-market-data",
+  "status": "monitored"
 }
