@@ -5,9 +5,9 @@ Gold cost about $20 an ounce for a century and $43 when the dollar left gold in 
 ## What stands out
 
 - **Gold passed $5,000 an ounce in February 2026**, the highest month in this record and 73% dearer than a year before. By November it had lost almost a quarter, to $3,800.
-- **It passed $1,000 in October 2009, $2,000 in December 2023, $3,000 in April 2025 and $4,000 in October 2025.** These are monthly averages, so single days got there sooner.
+- **It first went above $1,000 in October 2009, $2,000 in December 2023, $3,000 in April 2025 and $4,000 in October 2025.** These are monthly averages, so single days got there sooner.
 - **Gold can fall for a long time.** It averaged $675 in January 1980 and $256 in July 1999.
-- **Its 1980 peak was high even by later standards.** After US inflation, that $675 is worth about $2,900 in November 2026 money.
+- **After US inflation, no month beat January 1980 until February 2025.** That $675 is worth about $2,900 in November 2026 money.
 
 These prices are not adjusted for inflation unless we say so. Figures quoted are as of November 2026.
 
