@@ -40,4 +40,4 @@ This dataset is automatically updated daily via GitHub Actions. View the dataset
 
 ## License
 
-The World Bank prices (1960 onward) are under [CC BY 4.0](https://datacatalog.worldbank.org/public-licenses#cc-by), the World Bank's default data licence: credit the World Bank. The maintainers' own work is under the [Public Domain Dedication and License](https://opendatacommons.org/licenses/pddl/1-0/). We know of no stated restrictions on the Timothy Green historical records.
+The maintainers have licensed this dataset under the Public Domain Dedication and License. The World Bank publishes its prices (1960 onward) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), which asks you to credit it. We know of no stated restrictions on the Timothy Green historical records.
