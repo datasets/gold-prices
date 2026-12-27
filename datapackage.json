@@ -144,6 +144,7 @@
         },
         "y": {
           "type": "log",
+          "domain": [15, 10000],
           "label": "Price (USD per troy oz, log scale)",
           "tickFormat": "$,.0f",
           "grid": true
