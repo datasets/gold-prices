@@ -31,7 +31,7 @@ python scripts/process.py
 
 * Currently data has been sourced using multiple datasets:
   - **Historical data (1833–1959):** Timothy Green's Historical Gold Price Table, originally hosted at the National Mining Association. Note: as of 2026 this PDF requires a login to download; the update script handles this gracefully by skipping the PDF merge if the file is unavailable. Because only annual figures exist for this period, the monthly and monthly-processed files repeat the annual average price for every month of the year (i.e. all 12 months in 1890 carry the same value).
-  - **Modern data (1960–present):** [World Bank Commodity Markets](https://www.worldbank.org/en/research/commodity-markets), which is regularly updated and provides comprehensive, up-to-date data on a wide range of commodity prices.
+  - **Modern data (1960–present):** [World Bank Commodity Markets](https://www.worldbank.org/en/research/commodity-markets), which is regularly updated and provides comprehensive, up-to-date data on a wide range of commodity prices. Each month is the average of daily prices: the London afternoon fixing up to May 2025, and the spot price from June 2025.
 
 
 ## Automation
@@ -40,4 +40,4 @@ This dataset is automatically updated daily via GitHub Actions. View the dataset
 
 ## License
 
-The maintainers have licensed this dataset under the Public Domain Dedication and License. The World Bank data is freely available with no obvious restrictions; the Timothy Green historical records similarly carry no known restrictions.
+The World Bank prices (1960 onward) are under [CC BY 4.0](https://datacatalog.worldbank.org/public-licenses#cc-by), the World Bank's default data licence: credit the World Bank. The maintainers' own work is under the [Public Domain Dedication and License](https://opendatacommons.org/licenses/pddl/1-0/). We know of no stated restrictions on the Timothy Green historical records.
