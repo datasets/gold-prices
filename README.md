@@ -1,6 +1,6 @@
 <a className="gh-badge" href="https://datahub.io/core/gold-prices"><img src="https://badgen.net/badge/icon/View%20on%20datahub.io/orange?icon=https://datahub.io/datahub-cube-badge-icon.svg&label&scale=1.25" alt="badge" /></a>
 
-Gold cost about $20 an ounce for a century and $43 when the dollar left gold in August 1971; in November 2026 it was $3,800, after peaking above $5,000 in February. Monthly gold prices in USD since 1833. Historical data (1833–1959) is sourced from records compiled by Timothy Green; data from 1960 to the present is sourced from the World Bank Commodity Markets ("Pink Sheet").
+Historical gold prices in US dollars per troy ounce, yearly since 1833 and monthly since 1960, as CSV files to download. Gold cost about $20 an ounce for a century and $43 when the dollar left gold in August 1971; in November 2026 it was $3,800, after peaking above $5,000 in February. Prices from 1833 to 1959 come from records compiled by Timothy Green; from 1960 they are the World Bank's (the "Pink Sheet").
 
 ## What stands out
 
