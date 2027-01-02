@@ -11,6 +11,10 @@ Historical gold prices in US dollars per troy ounce, yearly since 1833 and month
 
 These prices are not adjusted for inflation unless we say so. Figures quoted are as of November 2026.
 
+## Stories from this data
+
+- [Why is Poland buying so much gold?](https://datahub.io/blog/poland-gold): Poland's central bank had about 100 tonnes of gold in 2017. It now has 700, more than the European Central Bank, and since 2023 no country has reported buying more.
+
 ## Data
 
 * [World Bank Commodity Markets](https://www.worldbank.org/en/research/commodity-markets)
